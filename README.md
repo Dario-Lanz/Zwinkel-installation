@@ -44,7 +44,7 @@ Beim ersten Mal fragt Zwinkel danach nach der Sprache, dem Namen und dem WLAN. D
 
 ## Mac-Programm mit Zusatzfunktionen
 
-Einige Funktionen brauchen ein Programm, das auf dem Rechner mitläuft: PC-Status, Spotify, Discord, Sondertasten und das Zeichnen eigener Gesichter am Rechner. Dafür gibt es die ZIP-Datei. Sie läuft nur auf Macs mit Apple-Chip ab macOS 12.1.
+Einige Funktionen brauchen ein Programm, das auf dem Rechner mitläuft: PC-Status, Agentenmonitor, Spotify, Discord, Makrotasten und das Zeichnen eigener Gesichter am Rechner. Dafür gibt es die ZIP-Datei. Sie läuft nur auf Macs mit Apple-Chip ab macOS 12.1.
 
 1. Die ZIP-Datei doppelklicken. Danach gibt es die Datei „Flash-Programm“, einzeln oder in einem Ordner. Sie an den Ort legen, an dem sie bleiben soll.
 2. „Flash-Programm“ doppelklicken. Beim ersten Mal blockiert macOS den Start, weil das Programm nicht bei Apple angemeldet ist. Die Meldung mit „Fertig“ schließen.
@@ -62,6 +62,7 @@ Tabelle 3: Schnelle Hilfe
 | Mac-Programm: Doppelklick öffnet nichts im Browser | Es ist noch nicht freigegeben: Schritt 3 unter „Mac-Programm mit Zusatzfunktionen“ |
 | Zwinkel fehlt im Fenster mit den Anschlüssen | Das Kabel direkt am Rechner einstecken. Buchsen am Monitor geben oft nur Strom, wenn der Monitor nicht zusätzlich per USB mit dem Rechner verbunden ist. Sonst ein anderes Kabel nehmen, das auch Daten überträgt |
 | „Zwinkel ist bereit zum Aufspielen“ und nichts geht weiter | Noch einmal „Gerät verbinden und prüfen“ klicken und den neuen Anschluss wählen. Er kann unter Windows eine andere COM-Nummer haben |
+| PC-Status, Agentenmonitor, Spotify, Discord oder Makrotasten zeigt „Mit dem Rechner verbinden“ | Diese Apps brauchen das Mac-Programm aus der ZIP-Datei. Ein fertiges Programm für Windows gibt es noch nicht. Beim Verwalten im Browser kann PC-Status kurz mit leeren Werten erscheinen, das ist kein Fehler am Gerät |
 | Der Anschluss ist belegt | Andere Tabs und Fenster mit dem Flash-Programm schließen |
 | Mac-Programm: Das Fenster meldet „failed to open … for writing“ | Der Ordner `.cache` im eigenen Benutzerordner ist gesperrt. Er braucht Schreibrechte, weil sich das Programm dort beim Start auspackt |
 | Das Mac-Programm soll wieder weg | Die Datei „Flash-Programm“ und den Ordner `~/.cache/Zwinkel` löschen |
