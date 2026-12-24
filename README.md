@@ -30,11 +30,12 @@ Andere Geräte sind nicht geprüft. Das Flash-Programm vergleicht das Gerät vor
 
 ## Einrichten
 
-1. Beide Dateien herunterladen und die ZIP-Datei doppelklicken. Daneben erscheint ein Ordner oder direkt die Datei „Flash-Programm“. Sie an den Ort legen, an dem sie bleiben soll.
-2. Das Flash-Programm doppelklicken. Beim ersten Mal blockiert macOS den Start, weil das Programm nicht bei Apple angemeldet ist:
-   a. Die Meldung schließen.
-   b. „Systemeinstellungen“ öffnen, „Datenschutz & Sicherheit“ wählen und nach unten scrollen.
-   c. Auf „Dennoch öffnen“ klicken und bestätigen. Das ist nur einmal nötig. So beschreibt es auch [Apple](https://support.apple.com/de-de/102445).
+1. Beide Dateien herunterladen. Die ZIP-Datei doppelklicken: Sie packt nur aus und startet noch nichts. Manche Browser packen sie schon beim Laden aus. Danach gibt es die Datei „Flash-Programm“, einzeln oder in einem Ordner. Sie an den Ort legen, an dem sie bleiben soll.
+2. **Einmalig freigeben.** macOS blockiert den ersten Start, weil das Programm nicht bei Apple angemeldet ist:
+   a. „Flash-Programm“ doppelklicken. macOS meldet, dass es nicht geöffnet wurde. Die Meldung mit „Fertig“ schließen und das Programm nicht in den Papierkorb legen.
+   b. Apfel-Menü › „Systemeinstellungen“ › „Datenschutz & Sicherheit“ öffnen und ganz nach unten zum Bereich „Sicherheit“ scrollen.
+   c. Auf „Dennoch öffnen“ klicken und in der nächsten Meldung auf „Öffnen“. Fragt macOS nach dem Mac-Passwort oder Touch ID, dort bestätigen. Der Knopf erscheint erst nach dem Startversuch aus Schritt a. So beschreibt es auch [Apple](https://support.apple.com/de-de/102445).
+   d. Danach startet das Programm immer mit einem Doppelklick.
 3. Ein Terminal-Fenster geht auf, danach die Seite des Flash-Programms im Browser. Das Terminal-Fenster offen lassen.
 4. „Software-Datei auswählen“ klicken und die Datei mit der Endung `.zwinkel` wählen.
 5. Zwinkel mit dem USB-Kabel anschließen und „Gerät verbinden und prüfen“ klicken. Im Fenster des Browsers den Anschluss des Geräts wählen, zum Beispiel „USB JTAG/serial debug unit“.
@@ -51,6 +52,7 @@ Tabelle 3: Schnelle Hilfe
 | Was ist los? | Was hilft |
 |---|---|
 | „Die Software-Datei ist unvollständig oder beschädigt“ | Die Datei noch einmal herunterladen |
+| Doppelklick auf „Flash-Programm“ öffnet nichts im Browser | Das Programm ist noch nicht freigegeben: Schritt 2 unter „Einrichten“ |
 | Der Anschluss ist belegt | Andere Tabs und Fenster mit dem Flash-Programm schließen |
 | Das Fenster meldet „failed to open … for writing“ | Der Ordner `.cache` im eigenen Benutzerordner ist gesperrt. Er braucht Schreibrechte, weil sich das Programm dort beim Start auspackt |
 | Das Flash-Programm soll wieder weg | Die Datei „Flash-Programm“ und den Ordner `~/.cache/Zwinkel` löschen |
