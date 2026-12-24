@@ -36,7 +36,7 @@ Andere Geräte sind nicht geprüft. Das Flash-Programm vergleicht das Gerät vor
 1. Die Dateien `20261224_v1.0.7_Zwinkel_Flash-Programm.html` und `20261224_v1.0.7_Zwinkel_Software.zwinkel` herunterladen.
 2. Die HTML-Datei doppelklicken. Das Flash-Programm öffnet sich im Browser. Öffnet sie ein anderer Browser als Chrome oder Edge: die Datei mit der rechten Maustaste anklicken, „Öffnen mit“ wählen und dort Chrome oder Edge nehmen.
 3. „Software-Datei auswählen“ klicken und die Datei mit der Endung `.zwinkel` wählen.
-4. Zwinkel mit dem USB-Kabel anschließen und „Gerät verbinden und prüfen“ klicken. Im Fenster des Browsers den Anschluss des Geräts wählen, zum Beispiel „USB JTAG/serial debug unit“, unter Windows mit „COM“ und einer Zahl.
+4. Zwinkel mit dem USB-Kabel direkt am Rechner anschließen, nicht am Monitor, und „Gerät verbinden und prüfen“ klicken. Im Fenster des Browsers den Anschluss des Geräts wählen, zum Beispiel „USB JTAG/serial debug unit“, unter Windows mit „COM“ und einer Zahl.
 5. Erscheint kein Anschluss: am Gerät BOOT gedrückt halten, RESET kurz drücken, BOOT loslassen und noch einmal klicken.
 6. „Aufspielen“ klicken und warten, bis die Seite den Abschluss meldet. Das Kabel dabei nicht abziehen. Das Häkchen „Vorher den ganzen Speicher löschen“ bleibt leer, damit die Einstellungen auf Zwinkel erhalten bleiben.
 
@@ -60,6 +60,8 @@ Tabelle 3: Schnelle Hilfe
 | „Die Software-Datei ist unvollständig oder beschädigt“ | Die Datei noch einmal herunterladen |
 | „Dieser Browser kann keine Geräte flashen“ | Die HTML-Datei in Google Chrome oder Microsoft Edge öffnen |
 | Mac-Programm: Doppelklick öffnet nichts im Browser | Es ist noch nicht freigegeben: Schritt 3 unter „Mac-Programm mit Zusatzfunktionen“ |
+| Zwinkel fehlt im Fenster mit den Anschlüssen | Das Kabel direkt am Rechner einstecken. Buchsen am Monitor geben oft nur Strom, wenn der Monitor nicht zusätzlich per USB mit dem Rechner verbunden ist. Sonst ein anderes Kabel nehmen, das auch Daten überträgt |
+| „Zwinkel ist bereit zum Aufspielen“ und nichts geht weiter | Noch einmal „Gerät verbinden und prüfen“ klicken und den neuen Anschluss wählen. Er kann unter Windows eine andere COM-Nummer haben |
 | Der Anschluss ist belegt | Andere Tabs und Fenster mit dem Flash-Programm schließen |
 | Mac-Programm: Das Fenster meldet „failed to open … for writing“ | Der Ordner `.cache` im eigenen Benutzerordner ist gesperrt. Er braucht Schreibrechte, weil sich das Programm dort beim Start auspackt |
 | Das Mac-Programm soll wieder weg | Die Datei „Flash-Programm“ und den Ordner `~/.cache/Zwinkel` löschen |
