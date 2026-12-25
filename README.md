@@ -10,12 +10,14 @@ Tabelle 1: Dateien der Version 1.0.8
 
 | Datei | Wofür |
 |---|---|
-| `20261225_v1.0.8_Zwinkel_Flash-Programm.html` | Das Flash-Programm im Browser, für Windows und Mac. Es spielt die Software auf Zwinkel auf |
+| `20261225_v1.0.8_Zwinkel_Flash-Programm.html` | Das Flash-Programm im Browser, für Windows und Mac. Es spielt die Software auf Zwinkel auf. PC-Status geht damit nicht |
 | `20261225_v1.0.8_Zwinkel_Software.zwinkel` | Die Software für Zwinkel |
-| `20261225_v1.0.8_Zwinkel_Flash-Programm-Windows.zip` | Nur bei Bedarf: das Programm für Windows mit PC-Status, Spotify, Discord und mehr |
-| `20261225_v1.0.8_Zwinkel_Flash-Programm-Mac.zip` | Nur bei Bedarf: dasselbe Programm für den Mac |
+| `20261225_v1.0.8_Zwinkel_Flash-Programm-Windows.zip` | Für PC-Status, Agentenmonitor, Spotify, Discord und Makrotasten: das Programm für Windows |
+| `20261225_v1.0.8_Zwinkel_Flash-Programm-Mac.zip` | Dasselbe Programm für den Mac |
 
 Für das Aufspielen reichen die ersten beiden Dateien.
+
+**Für PC-Status braucht es das Programm für Windows oder Mac.** Eine Seite im Browser darf CPU und Arbeitsspeicher des Rechners nicht lesen, und Zwinkel kann sie über das Kabel nicht selbst abfragen. Die Schritte stehen unter [Programm für PC-Status, Spotify, Discord und mehr](#programm-für-pc-status-spotify-discord-und-mehr).
 
 Zum Laden auf den Dateinamen klicken, dann auf der nächsten Seite oben rechts auf das Symbol „Download raw file“.
 
@@ -47,7 +49,7 @@ Beim ersten Mal fragt Zwinkel danach nach der Sprache, dem Namen und dem WLAN. D
 
 Einige Funktionen brauchen ein Programm, das auf dem Rechner mitläuft: PC-Status, Agentenmonitor, Spotify, Discord, Makrotasten und das Zeichnen eigener Gesichter am Rechner. Es gibt es für Windows und für den Mac, mit denselben Funktionen. Aufspielen und Verwalten kann es auch.
 
-Bitte immer nur eins benutzen: die HTML-Datei oder dieses Programm. Beide brauchen denselben USB-Anschluss.
+Das Programm muss laufen, solange Zwinkel die Werte zeigen soll. Vorher den Tab mit der HTML-Datei schließen, denn beide brauchen denselben USB-Anschluss.
 
 ### Windows
 
