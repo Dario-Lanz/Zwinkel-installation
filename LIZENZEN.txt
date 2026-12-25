@@ -1,4 +1,4 @@
-Zwinkel 1.0.7
+Zwinkel 1.0.8
 Copyright (C) 2026 Dario Lanz. Alle Rechte vorbehalten.
 
 Zwinkel enthält Bausteine anderer Hersteller. Für sie gelten die Lizenzen, die unten stehen.
