@@ -1,4 +1,4 @@
-Zwinkel 1.0.9
+Zwinkel 1.0.11
 Copyright (C) 2026 Dario Lanz. Alle Rechte vorbehalten.
 
 Zwinkel enthält Bausteine anderer Hersteller. Für sie gelten die Lizenzen, die unten stehen.
@@ -4590,6 +4590,19 @@ may consider it more useful to permit linking proprietary applications with
 the library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.  But first, please read
 <http://www.gnu.org/philosophy/why-not-lgpl.html>.
+
+
+==============================================================================
+Bitcoin-Verlauf (Daten): Coin Metrics, CC BY-NC 4.0; EZB-Kurse
+==============================================================================
+
+Bestandteil: Wochenwerte des Bitcoin-Kurses, fest im Programm (src/logic/btchistory_data.cpp)
+Quelle: Coin Metrics Community Data (PriceUSD), https://community-api.coinmetrics.io
+Lizenz: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0),
+        https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Euro-Umrechnung: Monatskurse USD je EUR der Europäischen Zentralbank (Quelle: EZB), https://data.ecb.europa.eu
+Änderungen: auf Wochenwerte verdichtet, in Euro umgerechnet, in 16 Bit logarithmisch gespeichert
+Abgerufen: 27.12.2026
 
 
 ==============================================================================
