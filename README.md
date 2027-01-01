@@ -13,7 +13,7 @@ Tabelle 1: Dateien der aktuellen Version
 | Datei | Wofür |
 |---|---|
 | `20261227_v1.0.11_Zwinkel_Software.zwinkel` | Die Software für Zwinkel, Version 1.0.11 |
-| `20270101_v1.0.11_Zwinkel_Flash-Programm-Windows.zip` | Das Flash-Programm für Windows, Version 1.0.11 vom 01.01.2027 |
+| `20270102_v1.0.11_Zwinkel_Flash-Programm-Windows.zip` | Das Flash-Programm für Windows, Version 1.0.11 vom 02.01.2027 |
 | `20261227_v1.0.11_Zwinkel_Flash-Programm-Mac.zip` | Das Flash-Programm für den Mac, Version 1.0.11 vom 27.12.2026 |
 
 Gebraucht werden zwei Dateien: die Software und das Flash-Programm für den eigenen Rechner. Das Flash-Programm spielt die Software auf, verwaltet Zwinkel und liefert die Werte für PC-Status, Agentenmonitor, Spotify, Discord und Makrotasten.
@@ -22,7 +22,9 @@ Zum Laden auf den Dateinamen klicken, dann auf der nächsten Seite oben rechts a
 
 ## Verbessertes Flash-Programm für Windows
 
-Das erste Flash-Programm 1.0.11 meldete an zwei Windows-Rechnern beim Aufspielen „Der Anschluss konnte nicht geöffnet werden“. Das Programm vom 01.01.2027 ist dafür verbessert und hat dieselbe Versionsnummer. Das Aufspielen ist damit an zwei Windows-Rechnern erprobt. Oben auf der Seite des Programms muss „Flash-Programm 1.0.11 vom 01.01.2027“ stehen.
+Das erste Flash-Programm 1.0.11 meldete an zwei Windows-Rechnern beim Aufspielen „Der Anschluss konnte nicht geöffnet werden“. Das ist seit dem Programm vom 01.01.2027 behoben und an zwei Windows-Rechnern erprobt.
+
+Mit dem Programm vom 02.01.2027 genügt zum Verbinden ein Klick: Es findet Zwinkel selbst, das Auswählen eines Anschlusses wie COM4 entfällt. Dieser neue Ablauf ist mit automatischen Tests geprüft, mit einem echten Zwinkel unter Windows noch nicht. Die Versionsnummer ist gleich geblieben. Oben auf der Seite des Programms muss „Flash-Programm 1.0.11 vom 02.01.2027“ stehen.
 
 ## Neu seit 1.0.9
 
@@ -59,8 +61,8 @@ Zuerst das Flash-Programm starten, dann die Software aufspielen.
 
 Ein älteres Flash-Programm vorher beenden, siehe „Von einer älteren Version kommen“.
 
-1. Die Datei `20270101_v1.0.11_Zwinkel_Flash-Programm-Windows.zip` herunterladen, mit der rechten Maustaste anklicken und „Alle extrahieren“ wählen.
-2. `20270101_v1.0.11_Zwinkel_Flash-Programm.exe` an den Ort legen, an dem sie bleiben soll, und doppelklicken.
+1. Die Datei `20270102_v1.0.11_Zwinkel_Flash-Programm-Windows.zip` herunterladen, mit der rechten Maustaste anklicken und „Alle extrahieren“ wählen.
+2. `20270102_v1.0.11_Zwinkel_Flash-Programm.exe` an den Ort legen, an dem sie bleiben soll, und doppelklicken.
 3. Meldet Windows „Der Computer wurde durch Windows geschützt“: „Weitere Informationen“ und dann „Trotzdem ausführen“ anklicken. Die Meldung kommt, weil das Programm nicht signiert ist.
 4. Ein schwarzes Fenster geht auf, danach die Seite im Browser. Das Fenster offen lassen. Zum Beenden schließen.
 
@@ -75,9 +77,11 @@ Ein älteres Flash-Programm vorher beenden, siehe „Von einer älteren Version 
 
 1. Die Datei `20261227_v1.0.11_Zwinkel_Software.zwinkel` herunterladen.
 2. Im Flash-Programm den Bereich „Aufspielen“ öffnen, „Software-Datei auswählen“ klicken und diese Datei wählen.
-3. Zwinkel mit dem USB-Kabel direkt am Rechner anschließen, nicht am Monitor, und „Gerät verbinden und prüfen“ klicken. Im Fenster des Browsers den Anschluss des Geräts wählen, zum Beispiel „USB JTAG/serial debug unit“, unter Windows mit „COM“ und einer Zahl. Meldet die Seite „Zwinkel wechselt in den Aufspielmodus“ oder „Zwinkel ist bereit zum Aufspielen“, noch einmal klicken und den neuen Anschluss wählen.
-4. Erscheint kein Anschluss: das Kabel stecken lassen, eine Minute warten und noch einmal klicken. Hilft das nicht, das Kabel abziehen, wieder anstecken und von vorn beginnen.
-5. „Aufspielen“ klicken und warten, bis die Seite den Abschluss meldet. Das Kabel dabei nicht abziehen. Das Häkchen „Vorher den ganzen Speicher löschen“ bleibt leer, damit die Einstellungen auf Zwinkel erhalten bleiben.
+3. Zwinkel mit dem USB-Kabel direkt am Rechner anschließen, nicht am Monitor, und „Gerät verbinden und prüfen“ klicken.
+   a. Windows: Das Programm findet Zwinkel selbst. Das kann einige Sekunden dauern. Nur wenn mehrere passende Geräte angeschlossen sind, öffnet sich ein Fenster zum Auswählen.
+   b. Mac: Im Fenster des Browsers den Anschluss des Geräts wählen, zum Beispiel „USB JTAG/serial debug unit“. Meldet die Seite „Zwinkel wechselt in den Aufspielmodus“ oder „Zwinkel ist bereit zum Aufspielen“, noch einmal klicken und den neuen Anschluss wählen.
+4. Wird Zwinkel nicht gefunden: das Kabel stecken lassen, eine Minute warten und noch einmal klicken. Hilft das nicht, das Kabel abziehen, wieder anstecken und von vorn beginnen.
+5. „Aufspielen“ klicken und warten, bis die Seite den Abschluss meldet. Das Kabel dabei nicht abziehen, das Flash-Programm nicht beenden und seine Seite im Vordergrund lassen. Das Häkchen „Vorher den ganzen Speicher löschen“ bleibt leer, damit die Einstellungen auf Zwinkel erhalten bleiben.
 
 Beim ersten Mal fragt Zwinkel danach nach der Sprache, dem Namen und dem WLAN. Das WLAN-Passwort wird nur auf dem Gerät eingegeben und dort verschlüsselt gespeichert.
 
@@ -151,8 +155,8 @@ Tabelle 3: Schnelle Hilfe
 | „Die Software-Datei ist unvollständig oder beschädigt“ | Die Datei noch einmal herunterladen |
 | „Dieser Browser kann keine Geräte flashen“ | Die Adresse der Seite kopieren und in Google Chrome oder Microsoft Edge öffnen |
 | Programm für den Mac: Doppelklick öffnet nichts im Browser | Es ist noch nicht freigegeben: Schritt 3 unter „Flash-Programm am Mac starten“ |
-| Zwinkel fehlt im Fenster mit den Anschlüssen | Das Kabel direkt am Rechner einstecken. Buchsen am Monitor geben oft nur Strom, wenn der Monitor nicht zusätzlich per USB mit dem Rechner verbunden ist. Sonst ein anderes Kabel nehmen, das auch Daten überträgt |
-| „Zwinkel wechselt in den Aufspielmodus“ oder „Zwinkel ist bereit zum Aufspielen“ und nichts geht weiter | Noch einmal „Gerät verbinden und prüfen“ klicken und den neuen Anschluss wählen. Er kann unter Windows eine andere COM-Nummer haben |
+| „Kein Zwinkel gefunden“, oder er fehlt im Fenster mit den Anschlüssen | Das Kabel direkt am Rechner einstecken. Buchsen am Monitor geben oft nur Strom, wenn der Monitor nicht zusätzlich per USB mit dem Rechner verbunden ist. Sonst ein anderes Kabel nehmen, das auch Daten überträgt |
+| „Zwinkel wechselt in den Aufspielmodus“ oder „Zwinkel ist bereit zum Aufspielen“ und nichts geht weiter | Noch einmal „Gerät verbinden und prüfen“ klicken und, falls sich ein Fenster öffnet, den neuen Anschluss wählen. Er kann unter Windows eine andere COM-Nummer haben |
 | PC-Status, Agentenmonitor, Spotify, Discord oder Makrotasten zeigt „Mit dem Rechner verbinden“ | Das Flash-Programm starten und „Mit dem Rechner starten“ einschalten |
 | Windows: Smart App Control blockiert das Programm | Diese Schutzfunktion von Windows 11 lässt nicht signierte Programme nicht zu und kennt [keine Ausnahme für einzelne Programme](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions). Zum Aufspielen dann einen anderen Rechner nehmen |
 | Der Anschluss ist belegt | Andere Tabs und Fenster mit dem Flash-Programm schließen. Läuft es im Hintergrund, das Programm doppelklicken und auf seiner Seite weitermachen |
