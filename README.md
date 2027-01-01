@@ -13,16 +13,16 @@ Tabelle 1: Dateien der aktuellen Version
 | Datei | Wofür |
 |---|---|
 | `20261227_v1.0.11_Zwinkel_Software.zwinkel` | Die Software für Zwinkel, Version 1.0.11 |
-| `20270101_v1.0.13_Zwinkel_Flash-Programm-Windows.zip` | Das Flash-Programm für Windows, Version 1.0.13 |
-| `20261227_v1.0.11_Zwinkel_Flash-Programm-Mac.zip` | Das Flash-Programm für den Mac, Version 1.0.11 |
+| `20270101_v1.0.11_Zwinkel_Flash-Programm-Windows.zip` | Das Flash-Programm für Windows, Version 1.0.11 vom 01.01.2027 |
+| `20261227_v1.0.11_Zwinkel_Flash-Programm-Mac.zip` | Das Flash-Programm für den Mac, Version 1.0.11 vom 27.12.2026 |
 
 Gebraucht werden zwei Dateien: die Software und das Flash-Programm für den eigenen Rechner. Das Flash-Programm spielt die Software auf, verwaltet Zwinkel und liefert die Werte für PC-Status, Agentenmonitor, Spotify, Discord und Makrotasten.
 
 Zum Laden auf den Dateinamen klicken, dann auf der nächsten Seite oben rechts auf das Symbol „Download raw file“.
 
-## Neu in 1.0.13 für Windows
+## Verbessertes Flash-Programm für Windows
 
-Mit Version 1.0.11 meldete das Flash-Programm an zwei Windows-Rechnern beim Aufspielen „Der Anschluss konnte nicht geöffnet werden“. Version 1.0.13 behebt das. Das Aufspielen ist an einem Windows-Rechner mit Zwinkel erprobt. Sie passt zur Software 1.0.11.
+Das erste Flash-Programm 1.0.11 meldete an zwei Windows-Rechnern beim Aufspielen „Der Anschluss konnte nicht geöffnet werden“. Das Programm vom 01.01.2027 ist dafür verbessert und hat dieselbe Versionsnummer. An einem Windows-Rechner ist das Aufspielen damit erprobt, an einem anderen ging es noch nicht. Oben auf der Seite des Programms muss „Flash-Programm 1.0.11 vom 01.01.2027“ stehen.
 
 ## Neu seit 1.0.9
 
@@ -59,8 +59,8 @@ Zuerst das Flash-Programm starten, dann die Software aufspielen.
 
 Ein älteres Flash-Programm vorher beenden, siehe „Von einer älteren Version kommen“.
 
-1. Die Datei `20270101_v1.0.13_Zwinkel_Flash-Programm-Windows.zip` herunterladen, mit der rechten Maustaste anklicken und „Alle extrahieren“ wählen.
-2. `20270101_v1.0.13_Zwinkel_Flash-Programm.exe` an den Ort legen, an dem sie bleiben soll, und doppelklicken.
+1. Die Datei `20270101_v1.0.11_Zwinkel_Flash-Programm-Windows.zip` herunterladen, mit der rechten Maustaste anklicken und „Alle extrahieren“ wählen.
+2. `20270101_v1.0.11_Zwinkel_Flash-Programm.exe` an den Ort legen, an dem sie bleiben soll, und doppelklicken.
 3. Meldet Windows „Der Computer wurde durch Windows geschützt“: „Weitere Informationen“ und dann „Trotzdem ausführen“ anklicken. Die Meldung kommt, weil das Programm nicht signiert ist.
 4. Ein schwarzes Fenster geht auf, danach die Seite im Browser. Das Fenster offen lassen. Zum Beenden schließen.
 
@@ -82,6 +82,8 @@ Ein älteres Flash-Programm vorher beenden, siehe „Von einer älteren Version 
 Beim ersten Mal fragt Zwinkel danach nach der Sprache, dem Namen und dem WLAN. Das WLAN-Passwort wird nur auf dem Gerät eingegeben und dort verschlüsselt gespeichert.
 
 ### Von einer älteren Version kommen
+
+Das gilt auch für das Flash-Programm 1.0.13 für Windows, das am 01.01.2027 kurz hier stand. Es heißt jetzt 1.0.11.
 
 1. Das Fenster des alten Flash-Programms schließen, falls es offen ist. Sonst startet das neue nicht.
 2. Läuft das alte Flash-Programm mit dem Rechner mit: dort den Schalter „Mit dem Rechner starten“ ausschalten, am Rechner abmelden und wieder anmelden.
