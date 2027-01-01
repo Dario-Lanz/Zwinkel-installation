@@ -22,7 +22,7 @@ Zum Laden auf den Dateinamen klicken, dann auf der nächsten Seite oben rechts a
 
 ## Neu in 1.0.13 für Windows
 
-Mit Version 1.0.11 meldete das Flash-Programm an zwei Windows-Rechnern beim Aufspielen „Der Anschluss konnte nicht geöffnet werden“. Version 1.0.13 soll das beheben. Mit einem Zwinkel an einem Windows-Rechner ist sie noch nicht erprobt. Sie passt zur Software 1.0.11.
+Mit Version 1.0.11 meldete das Flash-Programm an zwei Windows-Rechnern beim Aufspielen „Der Anschluss konnte nicht geöffnet werden“. Version 1.0.13 behebt das. Das Aufspielen ist an einem Windows-Rechner mit Zwinkel erprobt. Sie passt zur Software 1.0.11.
 
 ## Neu seit 1.0.9
 
@@ -57,7 +57,7 @@ Zuerst das Flash-Programm starten, dann die Software aufspielen.
 
 ### Flash-Programm unter Windows starten
 
-Das Programm wird auf einem Windows-Testrechner gestartet und geprüft, dort aber ohne angeschlossenen Zwinkel. Ein älteres Flash-Programm vorher beenden, siehe „Von einer älteren Version kommen“.
+Ein älteres Flash-Programm vorher beenden, siehe „Von einer älteren Version kommen“.
 
 1. Die Datei `20270101_v1.0.13_Zwinkel_Flash-Programm-Windows.zip` herunterladen, mit der rechten Maustaste anklicken und „Alle extrahieren“ wählen.
 2. `20270101_v1.0.13_Zwinkel_Flash-Programm.exe` an den Ort legen, an dem sie bleiben soll, und doppelklicken.
