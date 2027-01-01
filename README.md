@@ -8,17 +8,21 @@ Hier gibt es die Software für das Gerät und das Flash-Programm für Windows un
 
 ## Herunterladen
 
-Tabelle 1: Dateien der Version 1.0.11
+Tabelle 1: Dateien der aktuellen Version
 
 | Datei | Wofür |
 |---|---|
-| `20261227_v1.0.11_Zwinkel_Software.zwinkel` | Die Software für Zwinkel |
-| `20261227_v1.0.11_Zwinkel_Flash-Programm-Windows.zip` | Das Flash-Programm für Windows |
-| `20261227_v1.0.11_Zwinkel_Flash-Programm-Mac.zip` | Das Flash-Programm für den Mac |
+| `20261227_v1.0.11_Zwinkel_Software.zwinkel` | Die Software für Zwinkel, Version 1.0.11 |
+| `20270101_v1.0.13_Zwinkel_Flash-Programm-Windows.zip` | Das Flash-Programm für Windows, Version 1.0.13 |
+| `20261227_v1.0.11_Zwinkel_Flash-Programm-Mac.zip` | Das Flash-Programm für den Mac, Version 1.0.11 |
 
 Gebraucht werden zwei Dateien: die Software und das Flash-Programm für den eigenen Rechner. Das Flash-Programm spielt die Software auf, verwaltet Zwinkel und liefert die Werte für PC-Status, Agentenmonitor, Spotify, Discord und Makrotasten.
 
 Zum Laden auf den Dateinamen klicken, dann auf der nächsten Seite oben rechts auf das Symbol „Download raw file“.
+
+## Neu in 1.0.13 für Windows
+
+Mit Version 1.0.11 meldete das Flash-Programm an zwei Windows-Rechnern beim Aufspielen „Der Anschluss konnte nicht geöffnet werden“. Version 1.0.13 soll das beheben. Mit einem Zwinkel an einem Windows-Rechner ist sie noch nicht erprobt. Sie passt zur Software 1.0.11.
 
 ## Neu seit 1.0.9
 
@@ -53,10 +57,10 @@ Zuerst das Flash-Programm starten, dann die Software aufspielen.
 
 ### Flash-Programm unter Windows starten
 
-Das Programm ist auf einem Windows-Testrechner gestartet und geprüft, mit angeschlossenem Zwinkel aber noch nicht.
+Das Programm wird auf einem Windows-Testrechner gestartet und geprüft, dort aber ohne angeschlossenen Zwinkel. Ein älteres Flash-Programm vorher beenden, siehe „Von einer älteren Version kommen“.
 
-1. Die Datei `20261227_v1.0.11_Zwinkel_Flash-Programm-Windows.zip` herunterladen, mit der rechten Maustaste anklicken und „Alle extrahieren“ wählen.
-2. `20261227_v1.0.11_Zwinkel_Flash-Programm.exe` an den Ort legen, an dem sie bleiben soll, und doppelklicken.
+1. Die Datei `20270101_v1.0.13_Zwinkel_Flash-Programm-Windows.zip` herunterladen, mit der rechten Maustaste anklicken und „Alle extrahieren“ wählen.
+2. `20270101_v1.0.13_Zwinkel_Flash-Programm.exe` an den Ort legen, an dem sie bleiben soll, und doppelklicken.
 3. Meldet Windows „Der Computer wurde durch Windows geschützt“: „Weitere Informationen“ und dann „Trotzdem ausführen“ anklicken. Die Meldung kommt, weil das Programm nicht signiert ist.
 4. Ein schwarzes Fenster geht auf, danach die Seite im Browser. Das Fenster offen lassen. Zum Beenden schließen.
 
@@ -71,8 +75,8 @@ Das Programm ist auf einem Windows-Testrechner gestartet und geprüft, mit anges
 
 1. Die Datei `20261227_v1.0.11_Zwinkel_Software.zwinkel` herunterladen.
 2. Im Flash-Programm den Bereich „Aufspielen“ öffnen, „Software-Datei auswählen“ klicken und diese Datei wählen.
-3. Zwinkel mit dem USB-Kabel direkt am Rechner anschließen, nicht am Monitor, und „Gerät verbinden und prüfen“ klicken. Im Fenster des Browsers den Anschluss des Geräts wählen, zum Beispiel „USB JTAG/serial debug unit“, unter Windows mit „COM“ und einer Zahl. Meldet die Seite „Zwinkel ist bereit zum Aufspielen“, noch einmal klicken und den neuen Anschluss wählen.
-4. Erscheint kein Anschluss: am Gerät BOOT gedrückt halten, RESET kurz drücken, BOOT loslassen und noch einmal klicken.
+3. Zwinkel mit dem USB-Kabel direkt am Rechner anschließen, nicht am Monitor, und „Gerät verbinden und prüfen“ klicken. Im Fenster des Browsers den Anschluss des Geräts wählen, zum Beispiel „USB JTAG/serial debug unit“, unter Windows mit „COM“ und einer Zahl. Meldet die Seite „Zwinkel wechselt in den Aufspielmodus“ oder „Zwinkel ist bereit zum Aufspielen“, noch einmal klicken und den neuen Anschluss wählen.
+4. Erscheint kein Anschluss: das Kabel stecken lassen, eine Minute warten und noch einmal klicken. Hilft das nicht, das Kabel abziehen, wieder anstecken und von vorn beginnen.
 5. „Aufspielen“ klicken und warten, bis die Seite den Abschluss meldet. Das Kabel dabei nicht abziehen. Das Häkchen „Vorher den ganzen Speicher löschen“ bleibt leer, damit die Einstellungen auf Zwinkel erhalten bleiben.
 
 Beim ersten Mal fragt Zwinkel danach nach der Sprache, dem Namen und dem WLAN. Das WLAN-Passwort wird nur auf dem Gerät eingegeben und dort verschlüsselt gespeichert.
@@ -146,7 +150,7 @@ Tabelle 3: Schnelle Hilfe
 | „Dieser Browser kann keine Geräte flashen“ | Die Adresse der Seite kopieren und in Google Chrome oder Microsoft Edge öffnen |
 | Programm für den Mac: Doppelklick öffnet nichts im Browser | Es ist noch nicht freigegeben: Schritt 3 unter „Flash-Programm am Mac starten“ |
 | Zwinkel fehlt im Fenster mit den Anschlüssen | Das Kabel direkt am Rechner einstecken. Buchsen am Monitor geben oft nur Strom, wenn der Monitor nicht zusätzlich per USB mit dem Rechner verbunden ist. Sonst ein anderes Kabel nehmen, das auch Daten überträgt |
-| „Zwinkel ist bereit zum Aufspielen“ und nichts geht weiter | Noch einmal „Gerät verbinden und prüfen“ klicken und den neuen Anschluss wählen. Er kann unter Windows eine andere COM-Nummer haben |
+| „Zwinkel wechselt in den Aufspielmodus“ oder „Zwinkel ist bereit zum Aufspielen“ und nichts geht weiter | Noch einmal „Gerät verbinden und prüfen“ klicken und den neuen Anschluss wählen. Er kann unter Windows eine andere COM-Nummer haben |
 | PC-Status, Agentenmonitor, Spotify, Discord oder Makrotasten zeigt „Mit dem Rechner verbinden“ | Das Flash-Programm starten und „Mit dem Rechner starten“ einschalten |
 | Windows: Smart App Control blockiert das Programm | Diese Schutzfunktion von Windows 11 lässt nicht signierte Programme nicht zu und kennt [keine Ausnahme für einzelne Programme](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions). Zum Aufspielen dann einen anderen Rechner nehmen |
 | Der Anschluss ist belegt | Andere Tabs und Fenster mit dem Flash-Programm schließen. Läuft es im Hintergrund, das Programm doppelklicken und auf seiner Seite weitermachen |
