@@ -22,7 +22,7 @@ Zum Laden auf den Dateinamen klicken, dann auf der nächsten Seite oben rechts a
 
 ## Verbessertes Flash-Programm für Windows
 
-Das erste Flash-Programm 1.0.11 meldete an zwei Windows-Rechnern beim Aufspielen „Der Anschluss konnte nicht geöffnet werden“. Das Programm vom 01.01.2027 ist dafür verbessert und hat dieselbe Versionsnummer. An einem Windows-Rechner ist das Aufspielen damit erprobt, an einem anderen ging es noch nicht. Oben auf der Seite des Programms muss „Flash-Programm 1.0.11 vom 01.01.2027“ stehen.
+Das erste Flash-Programm 1.0.11 meldete an zwei Windows-Rechnern beim Aufspielen „Der Anschluss konnte nicht geöffnet werden“. Das Programm vom 01.01.2027 ist dafür verbessert und hat dieselbe Versionsnummer. Das Aufspielen ist damit an zwei Windows-Rechnern erprobt. Oben auf der Seite des Programms muss „Flash-Programm 1.0.11 vom 01.01.2027“ stehen.
 
 ## Neu seit 1.0.9
 
