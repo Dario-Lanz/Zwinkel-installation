@@ -2,21 +2,21 @@
 
 <img src="Zwinkel-Symbol.png" alt="Symbol von Zwinkel: ein Gesicht, das zwinkert" width="160">
 
-Zwinkel ist eine Uhr mit Gesicht für ein kleines Touch-Display. Er weckt, erinnert an Termine und Müllabfuhr, zeigt Wetter, Bitcoin und Aktien, spielt Radio und Musik und kennt 41 Spiele. Er zeigt Stimmungen, sagt in einer Sprechblase Bescheid und schläft nachts.
+Zwinkel ist eine Uhr mit Gesicht für ein kleines Touch-Display. Er weckt, erinnert an Termine und Müllabfuhr, zeigt Wetter, Bitcoin und Aktien, spielt Radio und Musik und kennt 43 Spiele. Er zeigt Stimmungen, sagt in einer Sprechblase Bescheid und schläft nachts.
 
 Hier gibt es die Software für das Gerät und das Flash-Programm für Windows und Mac, mit dem sie auf das Gerät kommt.
 
 ## Herunterladen
 
-Tabelle 1: Dateien der aktuellen Version
+Tabelle 1: Dateien zum Herunterladen
 
 | Datei | Wofür |
 |---|---|
-| `20261227_v1.0.11_Zwinkel_Software.zwinkel` | Die Software für Zwinkel, Version 1.0.11 |
+| `20270102_v1.0.13_Zwinkel_Software.zwinkel` | Die Software für Zwinkel, Version 1.0.13 |
 | `20270102_v1.0.11_Zwinkel_Flash-Programm-Windows.zip` | Das Flash-Programm für Windows, Version 1.0.11 vom 02.01.2027 |
 | `20261227_v1.0.11_Zwinkel_Flash-Programm-Mac.zip` | Das Flash-Programm für den Mac, Version 1.0.11 vom 27.12.2026 |
 
-Gebraucht werden zwei Dateien: die Software und das Flash-Programm für den eigenen Rechner. Das Flash-Programm spielt die Software auf, verwaltet Zwinkel und liefert die Werte für PC-Status, Agentenmonitor, Spotify, Discord und Makrotasten.
+Gebraucht werden zwei Dateien: die Software und das Flash-Programm für den eigenen Rechner. Die Versionsnummern dürfen sich unterscheiden: Das Flash-Programm 1.0.11 liest auch die Software 1.0.13. Das Flash-Programm spielt die Software auf, verwaltet Zwinkel und liefert die Werte für PC-Status, Agentenmonitor, Spotify, Discord und Makrotasten.
 
 Zum Laden auf den Dateinamen klicken, dann auf der nächsten Seite oben rechts auf das Symbol „Download raw file“.
 
@@ -26,9 +26,20 @@ Das erste Flash-Programm 1.0.11 meldete an zwei Windows-Rechnern beim Aufspielen
 
 Mit dem Programm vom 02.01.2027 genügt zum Verbinden ein Klick: Es findet Zwinkel selbst, das Auswählen eines Anschlusses wie COM4 entfällt. Dieser neue Ablauf ist mit automatischen Tests geprüft, mit einem echten Zwinkel unter Windows noch nicht. Die Versionsnummer ist gleich geblieben. Oben auf der Seite des Programms muss „Flash-Programm 1.0.11 vom 02.01.2027“ stehen.
 
+## Neu in der Software 1.0.13
+
+1. Mikrofon im Schnellzugriff: von oben nach unten wischen und das USB-Mikrofon mit einem Tippen ein- oder ausschalten. Eingeschaltet ist der Schalter rot. Beim Umschalten ist die USB-Verbindung kurz getrennt.
+2. Spiel „Rechnen“: zehn Aufgaben je Runde, ohne Zeitdruck. Nach einem Fehler zeigt Zwinkel die Aufgabe als Punkte zum Abzählen.
+3. Spiel „Nonogramm“: 36 Bilder in drei Größen. Jedes hat genau eine Lösung und geht ohne Raten auf.
+4. Der Bitcoin-Bereich ist jetzt die Ansicht „Kacheln“, und es gibt sie für jede Kryptowährung: Kurs, Verlauf, Rechner und Preisalarm, bei Bitcoin auch Netzwerk, Bitaxe und Kalender. Der Knopf „Bitcoin-Bereich“ in der App „Aktien“ entfällt. Zu den Kacheln führen ein Tippen auf die Währung und dann Wischen.
+5. Tanzen zu Musik im Raum: Zwinkel findet den Takt auch bei Lautsprechern mit wenig Bass. Dafür müssen „Zwinkel tanzt zur Musik“ und „Reagiert auch auf fremde Musik“ eingeschaltet sein, sein Gesicht muss zu sehen sein, und kein eigenes Radio oder Lied darf auf Pause stehen. Bei leiser Musik findet er den Takt oft nicht. Gemessen ist das mit künstlicher Musik, mit echter noch nicht.
+6. Geräusche und Musik aus Zwinkel brauchen weniger Rechenzeit.
+
+Wer später von 1.0.13 auf 1.0.11 zurückgeht, verliert dort fast alle Bestwerte der Spiele.
+
 ## Neu seit 1.0.9
 
-1. Bitcoin-Bereich in der App „Aktien“: Kurs in Euro und Dollar, Verlauf von 24 Stunden bis zurück ins Jahr 2010, Blockhöhe und Gebühren, Bitaxe, Kalender, Satoshi-Rechner und Preisalarm.
+1. Mehr zu Bitcoin in der App „Aktien“: Kurs in Euro und Dollar, Verlauf von 24 Stunden bis zurück ins Jahr 2010, Blockhöhe und Gebühren, Bitaxe, Kalender, Satoshi-Rechner und Preisalarm.
 2. Neue Ansichten für Krypto, Aktien und ETF, zum Beispiel als Uhr mit Kurs. Wischen wechselt die Ansicht. Reihenfolge und Auswahl stehen in den Einstellungen und gelten für alle Werte.
 3. Kennzahlen von Firmen über mehrere Jahre und der Termin der nächsten Dividende.
 4. Bitcoin-Dashboard im Flash-Programm: der Bereich „Bitcoin“ zeigt die Werte von Zwinkel am Rechner, über das USB-Kabel.
@@ -75,7 +86,7 @@ Ein älteres Flash-Programm vorher beenden, siehe „Von einer älteren Version 
 
 ### Software aufspielen
 
-1. Die Datei `20261227_v1.0.11_Zwinkel_Software.zwinkel` herunterladen.
+1. Die Datei `20270102_v1.0.13_Zwinkel_Software.zwinkel` herunterladen.
 2. Im Flash-Programm den Bereich „Aufspielen“ öffnen, „Software-Datei auswählen“ klicken und diese Datei wählen.
 3. Zwinkel mit dem USB-Kabel direkt am Rechner anschließen, nicht am Monitor, und „Gerät verbinden und prüfen“ klicken.
    a. Windows: Das Programm findet Zwinkel selbst. Das kann einige Sekunden dauern. Nur wenn mehrere passende Geräte angeschlossen sind, öffnet sich ein Fenster zum Auswählen.
@@ -123,6 +134,8 @@ Makrotasten brauchen auf dem Mac eine Freigabe unter „Datenschutz & Sicherheit
 1. Im Flash-Programm den Bereich „Verwalten“ öffnen, „Verbinden“ klicken und auf Zwinkel bestätigen.
 2. Den Bereich „Bitcoin“ öffnen.
 
+Nennt das Flash-Programm beim Bitaxe noch den „Bitcoin-Bereich“: auf Zwinkel in der App „Aktien“ auf Bitcoin tippen und bis zur Ansicht „Kacheln“ wischen. Dort steht „Bitaxe“. Gibt es unter der Liste eine Zeile „Bitcoin“, führt sie direkt dorthin.
+
 Solange diese Verbindung besteht, ruhen PC-Status, Agentenmonitor, Spotify, Discord und Makrotasten.
 
 ## Eigene Apps
@@ -140,9 +153,9 @@ Platz ist für 16 Apps. Das Flash-Programm hebt von jeder eine Kopie auf dem Rec
 ## Zwinkel als Mikrofon
 
 1. Zwinkel mit dem USB-Kabel am Rechner anschließen.
-2. Auf Zwinkel „Einstellungen › Mikrofon“ öffnen und das USB-Mikrofon einschalten. Oben erscheint ein rotes Zeichen, solange es an ist.
+2. Auf Zwinkel von oben nach unten wischen und auf „Mikrofon“ tippen. Rot heißt eingeschaltet. Das geht auch unter „Einstellungen › Mikrofon“.
 3. Am Rechner in den Ton-Einstellungen oder im Programm für Anrufe „Zwinkel“ als Mikrofon wählen.
-4. Zum Ausschalten auf das rote Zeichen tippen und im Menü das USB-Mikrofon ausschalten.
+4. Zum Ausschalten noch einmal auf „Mikrofon“ tippen.
 
 Nach jedem Neustart von Zwinkel ist das Mikrofon aus. Am Mac ist es mit einem Testton geprüft, unter Windows noch nicht.
 
@@ -169,4 +182,4 @@ Tabelle 3: Schnelle Hilfe
 
 ## Lizenzen
 
-Copyright (C) 2026 Dario Lanz. Zwinkel enthält Bausteine anderer Hersteller. Ihre Namen und Lizenztexte stehen in `LIZENZEN.txt`, die des Flash-Programms in der gleichnamigen Datei in der ZIP-Datei.
+Copyright (C) 2026, 2027 Dario Lanz. Zwinkel enthält Bausteine anderer Hersteller. Ihre Namen und Lizenztexte stehen in `LIZENZEN.txt`, die des Flash-Programms in der gleichnamigen Datei in der ZIP-Datei.
